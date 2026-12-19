@@ -1,0 +1,14 @@
+{
+  "routes": 66770,
+  "airports_served": 3214,
+  "airlines": 546,
+  "countries": 237,
+  "median_distance_km": 1198.9815450253593,
+  "long_haul_share": 0.1003744196495432,
+  "domestic_share": 0.48015575857421,
+  "top10_hub_share": 0.08094203983825071,
+  "hubs_for_half_of_traffic": 148,
+  "busiest_airport": "Atlanta (ATL)",
+  "largest_airline": "Ryanair",
+  "largest_airline_routes": 2484
+}
