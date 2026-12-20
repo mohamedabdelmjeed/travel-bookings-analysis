@@ -14,6 +14,8 @@ snapshot, not as today's schedule.
 This is an analysis of a public dataset. It is not the booking data of any
 company, and the figures describe that dataset, not any employer's results.
 
+![Travel network dashboard](dashboard/travel_network_dashboard.png)
+
 ## The questions
 
 1. How big is the network, and how concentrated are its hubs?
